@@ -6,7 +6,7 @@
 💼 I build modern, responsive websites — WordPress, Squarespace, Webflow, Wix  
 🛠️ Tech I use: HTML · CSS · JavaScript · PHP · React · WordPress  
 💡 Passionate about turning design ideas into real, working websites  
-📫 Reach me: [email protected] | [LinkedIn](https://www.linkedin.com/) | [Portfolio](https://yourwebsite.com)
+📫 Reach me: [email protected] | [LinkedIn](https://www.linkedin.com/in/poritosroy/) |
 
 ---
 
